@@ -3,9 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="fAIrbury Academy teaches AI to people in Fairbury, Nebraska. Plain-English classes and help with ChatGPT and other AI tools, built for skeptics. First module free.">
-<link rel="icon" href="data:,">
-<title>AI Classes in Fairbury, Nebraska | fAIrbury Academy</title>
+<meta name="description" content="fAIrbury.ai teaches AI that is useful and safe for your data, in plain English. Online classes on Zoom, a free scam-safety talk, and a free library.">
+<link rel="canonical" href="https://fairbury.ai/">
+<meta name="theme-color" content="#111921">
+<link rel="icon" href="assets/schoolhouse.jpg" type="image/jpeg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="fAIrbury.ai">
+<meta property="og:title" content="Online AI Classes on Zoom | fAIrbury.ai">
+<meta property="og:description" content="Plain-English AI classes on Zoom, a free online scam-safety talk, and a free library of AI safety materials.">
+<meta property="og:url" content="https://fairbury.ai/">
+<meta property="og:image" content="https://fairbury.ai/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chalkboard drawing of the fAIrbury.ai logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Online AI Classes on Zoom | fAIrbury.ai">
+<meta name="twitter:description" content="Plain-English AI classes on Zoom, a free online scam-safety talk, and a free library of AI safety materials.">
+<meta name="twitter:image" content="https://fairbury.ai/assets/og-image.jpg">
+<title>Online AI Classes on Zoom | fAIrbury.ai</title>
+<link rel="preload" href="assets/fonts/AtkinsonHyperlegible-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/AtkinsonHyperlegible-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "fAIrbury.ai",
+  "url": "https://fairbury.ai/",
+  "logo": "https://fairbury.ai/assets/schoolhouse.jpg",
+  "description": "fAIrbury.ai teaches AI that is useful and safe for your data, in plain English, through online classes on Zoom, a free scam-safety talk, and a free library.",
+  "areaServed": ["Fairbury, Nebraska", "Beatrice, Nebraska", "Nebraska"]
+}
+</script>
 <script>
 /* Set context before first paint: saved choices win, reduced motion is the default. */
 (function () {
@@ -25,63 +53,74 @@
 })();
 </script>
 <style>
-@font-face { font-family: 'Caveat'; src: url('assets/Caveat-Regular.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('assets/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('assets/fonts/AtkinsonHyperlegible-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
 
 @property --lift { syntax: '<length>'; inherits: false; initial-value: 0px; }
 
 :root {
   --spring: cubic-bezier(.34, 1.56, .64, 1);
   --glide: cubic-bezier(.22, 1, .36, 1);
-  --brand: #E8482F;
-  --gold: #E8A800;
-  --cream: #FFF6DE;
-  --chalk: #ffe9a5;
-  --img-bg: #f7efdb;
+  --brand: #A72D2A;
+  --brand-dark: #7F2728;
+  --gold: #F2CD00;
+  --gold-dark: #C4AB1F;
+  --cream: #FDEEB6;
+  --chalk: #FDEEB6;
+  --navy: #111921;
+  --paper: #FBF6E9;
+  --img-bg: #FBF6E9;
 }
 html[data-theme="paper"] {
   color-scheme: light;
-  --bg: #FFF9EF;
-  --ink: #1c1a16;
-  --card: #fffdf7;
-  --line: #d8cdb4;
+  --bg: #FBF6E9;
+  --ink: #111921;
+  --card: #FFFDF6;
+  --line: #D9CBA8;
   --accent: var(--brand);
-  --accent-ink: color-mix(in srgb, var(--brand) 76%, black);
-  --sign-bg: #f3e8cf;
-  --sign-ink: color-mix(in srgb, var(--brand) 80%, black);
-  --shadow: rgba(28, 26, 22, .16);
-  --focus: color-mix(in srgb, var(--gold) 72%, black);
+  --accent-ink: var(--brand-dark);
+  --btn-bg: var(--brand);
+  --btn-fg: var(--paper);
+  --sign-bg: var(--cream);
+  --sign-ink: var(--brand-dark);
+  --shadow: rgba(17, 25, 33, .16);
+  --focus: var(--brand-dark);
   --dock-on-bg: var(--ink);
   --dock-on-fg: var(--bg);
 }
 html[data-theme="green"] {
   color-scheme: dark;
-  --bg: #2E4B3F;
+  --bg: #7F2728;
   --ink: var(--cream);
-  --card: color-mix(in srgb, var(--bg) 86%, white);
-  --line: color-mix(in srgb, var(--cream) 34%, var(--bg));
+  --card: color-mix(in srgb, var(--bg) 86%, black);
+  --line: color-mix(in srgb, var(--cream) 45%, var(--bg));
   --accent: var(--brand);
-  --accent-ink: var(--chalk);
-  --sign-bg: color-mix(in srgb, var(--bg) 68%, black);
-  --sign-ink: var(--chalk);
+  --accent-ink: var(--cream);
+  --btn-bg: var(--gold);
+  --btn-fg: var(--navy);
+  --sign-bg: color-mix(in srgb, var(--bg) 70%, black);
+  --sign-ink: var(--cream);
   --shadow: rgba(0, 0, 0, .38);
-  --focus: var(--chalk);
-  --dock-on-bg: var(--chalk);
-  --dock-on-fg: #1c1a16;
+  --focus: var(--gold);
+  --dock-on-bg: var(--cream);
+  --dock-on-fg: var(--navy);
 }
 html[data-theme="black"] {
   color-scheme: dark;
-  --bg: #0D1319;
+  --bg: #111921;
   --ink: var(--cream);
   --card: color-mix(in srgb, var(--bg) 85%, white);
-  --line: color-mix(in srgb, var(--cream) 27%, var(--bg));
+  --line: color-mix(in srgb, var(--cream) 30%, var(--bg));
   --accent: var(--brand);
-  --accent-ink: var(--chalk);
-  --sign-bg: color-mix(in srgb, var(--bg) 78%, white);
-  --sign-ink: var(--chalk);
+  --accent-ink: var(--gold);
+  --btn-bg: var(--brand);
+  --btn-fg: var(--paper);
+  --sign-bg: color-mix(in srgb, var(--bg) 80%, white);
+  --sign-ink: var(--gold);
   --shadow: rgba(0, 0, 0, .5);
-  --focus: var(--chalk);
-  --dock-on-bg: var(--chalk);
-  --dock-on-fg: #1c1a16;
+  --focus: var(--gold);
+  --dock-on-bg: var(--gold);
+  --dock-on-fg: var(--navy);
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -95,7 +134,7 @@ body {
   background-image: radial-gradient(color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1.5px);
   background-size: 22px 22px;
   color: var(--ink);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
   line-height: 1.65;
   font-size: 1rem;
   text-wrap: pretty;
@@ -103,10 +142,10 @@ body {
   padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
   transition: background-color .55s var(--glide), color .55s var(--glide);
 }
-::selection { background: var(--chalk); color: #1c1a16; }
+::selection { background: var(--gold); color: var(--navy); }
 
 .wrap { max-width: 60rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 1.5rem) clamp(2rem, 6vw, 3.5rem); }
-h1, h2, h3, .caveat { font-family: 'Caveat', cursive; font-weight: normal; text-wrap: balance; }
+h1, h2, h3, .caveat { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-weight: 700; text-wrap: balance; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: 60; background: var(--ink); color: var(--bg);
@@ -134,11 +173,11 @@ h1, h2, h3, .caveat { font-family: 'Caveat', cursive; font-weight: normal; text-
   box-shadow: 0 10px 28px var(--shadow);
   transition: background-color .55s var(--glide), border-color .55s var(--glide);
 }
-.dock .dock-label { font-family: 'Caveat', cursive; font-size: 22px; line-height: 1; padding: 0 2px 0 8px; }
+.dock .dock-label { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 22px; line-height: 1; padding: 0 2px 0 8px; }
 .dock .group { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem; }
 .dock .sep { width: 2px; align-self: stretch; margin: .3rem .15rem; background: var(--line); border-radius: 2px; }
 .dock button {
-  font-family: Georgia, serif; font-size: 14px; color: var(--ink);
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 14px; color: var(--ink);
   background: transparent; border: 2px solid transparent; border-radius: 999px;
   min-height: 42px; padding: 7px 13px; cursor: pointer;
   display: inline-flex; align-items: center; gap: .45rem;
@@ -149,9 +188,9 @@ h1, h2, h3, .caveat { font-family: 'Caveat', cursive; font-weight: normal; text-
 .dock button:active { transform: scale(.95); }
 .dock button[aria-pressed="true"] { background: var(--dock-on-bg); color: var(--dock-on-fg); border-color: var(--dock-on-bg); }
 .dock .swatch { width: .95rem; height: .95rem; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--ink) 45%, transparent); flex: 0 0 auto; }
-.swatch-paper { background: #FFF9EF; }
-.swatch-green { background: #2E4B3F; }
-.swatch-black { background: #0D1319; }
+.swatch-paper { background: #FBF6E9; }
+.swatch-green { background: #7F2728; }
+.swatch-black { background: #111921; }
 @media (max-width: 560px) {
   .dock { border-radius: 24px; width: 100%; padding: 6px 8px; }
   .dock .sep, .dock .dock-label { display: none; }
@@ -171,7 +210,7 @@ h1, h2, h3, .caveat { font-family: 'Caveat', cursive; font-weight: normal; text-
   padding: .35rem 2.1rem .55rem; transform: rotate(-1.6deg);
   box-shadow: 4px 5px 0 var(--shadow);
   transition: background-color .55s var(--glide), border-color .55s var(--glide); }
-.sign span { font-family: 'Caveat', cursive; font-size: clamp(2rem, 7vw, 2.4rem); line-height: 1.1; color: var(--sign-ink);
+.sign span { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: clamp(2rem, 7vw, 2.4rem); line-height: 1.1; color: var(--sign-ink);
   transition: color .55s var(--glide); }
 
 /* ---------- Hero ---------- */
@@ -222,7 +261,7 @@ h1, h2, h3, .caveat { font-family: 'Caveat', cursive; font-weight: normal; text-
   border-radius: .55rem; border: 2px solid color-mix(in srgb, var(--ink) 14%, transparent); display: block; }
 .card h3 { font-size: clamp(1.9rem, 5.5vw, 2.25rem); line-height: 1.1; margin: .85rem 0 .35rem; transform: translateZ(22px); }
 .card p { font-size: .94rem; color: color-mix(in srgb, var(--ink) 72%, var(--bg)); transform: translateZ(14px); }
-.card .tap { display: inline-block; margin-top: .55rem; font-family: 'Caveat', cursive;
+.card .tap { display: inline-block; margin-top: .55rem; font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
   font-size: 1.5rem; line-height: 1.1; color: var(--accent-ink); transform: translateZ(26px);
   transition: color .55s var(--glide); }
 .card:hover .tap { text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 4px; }
@@ -252,7 +291,7 @@ h2 { font-size: clamp(2.45rem, 7.5vw, 3.4rem); line-height: 1.12; text-align: ce
   text-align: center; max-width: 40rem; margin: 0 auto clamp(1.4rem, 4vw, 2.1rem); }
 
 .price-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; }
-.chip { font-family: 'Caveat', cursive; font-size: 1.55rem; line-height: 1.15;
+.chip { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 1.55rem; line-height: 1.15;
   padding: .45rem 1.25rem .6rem; border-radius: 999px;
   border: 2px solid var(--line); background: var(--card);
   box-shadow: 0 4px 12px var(--shadow);
@@ -270,10 +309,10 @@ h2 { font-size: clamp(2.45rem, 7.5vw, 3.4rem); line-height: 1.12; text-align: ce
   transition: background-color .55s var(--glide); }
 .form-zone { container-type: inline-size; }
 form.signup { max-width: 44rem; margin: 0 auto; display: grid; gap: 1.15rem; }
-label.q, span.q { display: block; font-family: 'Caveat', cursive; font-size: 1.75rem; line-height: 1.15; margin-bottom: .45rem; }
-label.q .hint { font-size: 1.2rem; color: color-mix(in srgb, var(--ink) 62%, var(--bg)); }
+label.q, span.q { display: block; font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 1.75rem; line-height: 1.15; margin-bottom: .45rem; }
+label.q .hint { font-size: 1.2rem; color: color-mix(in srgb, var(--ink) 78%, var(--bg)); }
 input[type="text"], input[type="email"], input[type="tel"] {
-  width: 100%; font-family: Georgia, serif; font-size: 1rem; color: var(--ink);
+  width: 100%; font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 1rem; color: var(--ink);
   background: var(--card); border: 2px solid var(--line); border-radius: .55rem;
   padding: .8rem .95rem; min-height: 3rem;
   transition: border-color .35s var(--glide), box-shadow .45s var(--spring), background-color .55s var(--glide); }
@@ -304,12 +343,12 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus {
   .radios.count label { justify-content: center; text-align: center; }
   .radios.count label:last-child { grid-column: 1 / -1; }
 }
-.btn { display: inline-block; font-family: Georgia, serif; font-size: 1.12rem; color: var(--cream);
-  background: var(--accent); padding: .92rem 2.6rem; min-height: 3.4rem;
+.btn { display: inline-block; font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 1.12rem; font-weight: 700; color: var(--btn-fg);
+  background: var(--btn-bg); color: var(--btn-fg); padding: .92rem 2.6rem; min-height: 3.4rem;
   border-radius: .65rem; border: none; cursor: pointer;
   box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 38%, transparent);
   transition: transform .5s var(--spring), background-color .35s var(--glide), box-shadow .4s var(--glide); }
-.btn:hover { background: color-mix(in srgb, var(--accent) 86%, black); transform: translateY(-3px) rotate(-.6deg) scale(1.02); }
+.btn:hover { background: color-mix(in srgb, var(--btn-bg) 86%, black); transform: translateY(-3px) rotate(-.6deg) scale(1.02); }
 .btn:active { transform: scale(.96); }
 .form-note { font-size: .92rem; color: color-mix(in srgb, var(--ink) 70%, var(--bg));
   text-align: center; max-width: 39rem; margin: .2rem auto 0; }
@@ -331,18 +370,18 @@ input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus {
 footer { border-top: 2px dashed var(--line); margin-top: clamp(2.4rem, 6vw, 3.6rem);
   padding: 1.8rem 0 .6rem; text-align: center; transition: border-color .55s var(--glide); }
 footer p { font-size: .92rem; color: color-mix(in srgb, var(--ink) 70%, var(--bg)); }
-footer .made { font-family: 'Caveat', cursive; font-size: 1.8rem; color: var(--ink); margin-bottom: .3rem; }
+footer .made { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: 1.8rem; color: var(--ink); margin-bottom: .3rem; }
 footer .made b { color: var(--accent-ink); font-weight: normal; }
 
 /* ---------- Board wipe ---------- */
 #wipe { position: fixed; inset: 0; z-index: 70; pointer-events: none;
   background:
     repeating-linear-gradient(97deg, transparent 0 7rem, rgba(255, 246, 222, .045) 7rem 9.5rem),
-    #0D1319;
+    #111921;
   transform: translateY(-101%); transition: transform .68s var(--glide);
   display: flex; align-items: center; justify-content: center; }
 #wipe.on { transform: translateY(0); pointer-events: auto; }
-#wipe span { font-family: 'Caveat', cursive; font-size: clamp(2.4rem, 9vw, 3.4rem); color: var(--cream);
+#wipe span { font-family: 'Atkinson Hyperlegible', Arial, sans-serif; font-size: clamp(2.4rem, 9vw, 3.4rem); color: var(--cream);
   opacity: 0; transform: translateY(14px) rotate(-1.5deg);
   transition: opacity .35s var(--glide) .3s, transform .55s var(--spring) .3s; }
 #wipe.on span { opacity: 1; transform: rotate(-1.5deg); }
@@ -389,6 +428,24 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
   html { scroll-behavior: auto; }
   .swing, .shake { animation: none; }
 }
+
+picture { display: contents; }
+.card .print picture, .demo picture { display: contents; }
+/* ---------- Real links on cards, offers, focus ---------- */
+a.card { display: block; text-decoration: none; color: inherit; }
+a.card:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.offers { display: grid; gap: 1.1rem; max-width: 46rem; margin: 1.6rem auto 0; text-align: left; }
+.offer { background: var(--card); border: 2px solid var(--line); border-radius: 1rem; padding: 1.2rem 1.35rem; box-shadow: 0 8px 18px var(--shadow); }
+.offer h3 { font-size: clamp(1.35rem, 4vw, 1.6rem); line-height: 1.2; margin-bottom: .4rem; }
+.offer .price { display: inline-block; font-weight: 700; color: var(--accent-ink); margin-bottom: .35rem; }
+.offer p { color: color-mix(in srgb, var(--ink) 86%, var(--bg)); }
+.offer ul { margin: .5rem 0 0 1.2rem; color: color-mix(in srgb, var(--ink) 86%, var(--bg)); }
+.offer li + li { margin-top: .25rem; }
+.enroll { text-align: center; margin: 1.5rem auto 0; font-weight: 700; }
+.enroll a { color: var(--accent-ink); }
+.site-nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; justify-content: center; margin-top: .8rem; }
+.site-nav a { color: var(--accent-ink); font-weight: 700; }
+footer .site-nav { margin-top: .6rem; }
 </style>
 </head>
 <body>
@@ -402,8 +459,8 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
     <span class="dock-label" aria-hidden="true">your board:</span>
     <span class="group" role="group" aria-label="Theme">
       <button type="button" data-theme-btn="paper" aria-pressed="true"><span class="swatch swatch-paper" aria-hidden="true"></span>Paper</button>
-      <button type="button" data-theme-btn="green" aria-pressed="false"><span class="swatch swatch-green" aria-hidden="true"></span>Green board</button>
-      <button type="button" data-theme-btn="black" aria-pressed="false"><span class="swatch swatch-black" aria-hidden="true"></span>Blackboard</button>
+      <button type="button" data-theme-btn="green" aria-pressed="false"><span class="swatch swatch-green" aria-hidden="true"></span>Crimson board</button>
+      <button type="button" data-theme-btn="black" aria-pressed="false"><span class="swatch swatch-black" aria-hidden="true"></span>Navy board</button>
     </span>
     <span class="sep" aria-hidden="true"></span>
     <span class="group" role="group" aria-label="Reading comfort">
@@ -417,53 +474,78 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
   <div class="hanging">
     <div class="swing">
       <div class="ropes" aria-hidden="true"></div>
-      <div class="sign"><span>soon here</span></div>
+      <div class="sign"><span>online on Zoom</span></div>
     </div>
   </div>
 
   <div class="hero">
-    <span class="clock-wrap"><img class="clock" id="clock" src="assets/clock.png" alt="Hand-drawn clock" width="1600" height="1600"></span>
-    <h1>Class will be in session.</h1>
-    <p class="sub">Our full site is still being built. Meanwhile, the free materials are ready below. <b>All it costs is your time.</b></p>
+    <span class="clock-wrap"><picture><source srcset="assets/clock.webp" type="image/webp"><img class="clock" id="clock" src="assets/clock.jpg" alt="Hand-drawn clock" width="336" height="336" fetchpriority="high"></picture></span>
+    <h1>Learn AI safely, online.</h1>
+    <p class="sub">fAIrbury.ai teaches AI that is useful and safe for your data, in plain English, from a self-taught journey. Live classes on Zoom, a free scam-safety talk, and a free library. <b>Start with the free materials below.</b></p>
   </div>
 
   <div class="cards-zone">
     <div class="cards">
-      <div class="card" id="card-board" role="link" tabindex="0" aria-label="Open the free scams and safety page">
-        <div class="print"><img src="assets/chalkboard.png" alt="fAIrbury.ai chalkboard" width="1400" height="960"></div>
+      <a class="card" id="card-board" href="safety/" aria-label="Open the free scams and safety page">
+        <div class="print"><picture><source srcset="assets/chalkboard.webp" type="image/webp"><img src="assets/chalkboard.jpg" alt="Chalkboard drawing of the fAIrbury.ai logo" width="800" height="464"></picture></div>
         <h3>Free materials</h3>
         <p>Scams and safety, in plain English. The five habits, mail red flags, and what never to type into AI.</p>
-        <span class="tap">click the chalkboard</span>
-      </div>
-      <div class="card" id="card-bell" role="link" tabindex="0" aria-label="Ring the bell to join the mailing list">
-        <div class="print"><img src="assets/bell-badge.png" alt="fAIrbury Academy bell badge" width="1200" height="1200"></div>
+        <span class="tap">open the free safety page</span>
+      </a>
+      <a class="card" id="card-bell" href="#signup" aria-label="Ring the bell to join the waitlist">
+        <div class="print"><picture><source srcset="assets/bell-badge.webp" type="image/webp"><img src="assets/bell-badge.jpg" alt="Hand-drawn bell badge with the fAIrbury name" width="800" height="800"></picture></div>
         <h3>Ring the bell</h3>
-        <p>Answer a few questions and join the mailing list. You pick the topics and how many emails you get.</p>
-        <span class="tap">click the bell</span>
-      </div>
-      <div class="card" id="card-school" role="link" tabindex="0" aria-label="Peek into the classroom demos">
-        <div class="print"><img src="assets/schoolhouse.png" alt="fAIrbury Academy schoolhouse" width="1400" height="900"></div>
+        <p>Join the waitlist and get notified when enrollment opens. You pick the topics and how many emails you get.</p>
+        <span class="tap">join the waitlist</span>
+      </a>
+      <a class="card" id="card-school" href="#classroom" aria-label="Peek into the classroom demos">
+        <div class="print"><picture><source srcset="assets/schoolhouse.webp" type="image/webp"><img src="assets/schoolhouse.jpg" alt="Hand-drawn schoolhouse with the fAIrbury name" width="800" height="403"></picture></div>
         <h3>Peek into the classroom</h3>
         <p>Demo reels of class in session: a teacher at the board, walking the room, one-on-one help.</p>
-        <span class="tap">click the schoolhouse</span>
-      </div>
+        <span class="tap">see the classroom demo</span>
+      </a>
     </div>
   </div>
 
   <section class="block" id="ai-classes">
-    <h2 class="reveal">AI classes and ChatGPT help in Fairbury, Nebraska</h2>
-    <p class="lede">fAIrbury Academy teaches AI to people, in plain English, with no sales pitch. If you are skeptical about AI, you are who this is for. Start with the free first module, then take classes and labs one at a time at a flat $15.99 each, no subscriptions, no discount games.</p>
-    <div class="price-chips">
-      <span class="chip">First module: <b>free</b></span>
-      <span class="chip">Classes and labs: <b>$15.99 flat</b> each</span>
+    <h2 class="reveal">Online AI classes and ChatGPT help from fAIrbury.ai</h2>
+    <p class="lede">fAIrbury.ai teaches AI to people, in plain English. If you are skeptical about AI, you are who this is for. Start with the free scam-safety talk and the free library, then choose the class plan if you want lessons built around you.</p>
+    <div class="offers">
+      <article class="offer" id="class-plan">
+        <h3>Personalized class plan</h3>
+        <span class="price">$49</span>
+        <p>A class plan shaped around what you want to do with AI.</p>
+        <ul>
+          <li>Live online over Zoom.</li>
+          <li>You get one weekday, between 10am and 5pm.</li>
+          <li>Sessions are 40 minutes or less.</li>
+          <li>Tailored to you, at your pace.</li>
+        </ul>
+      </article>
+      <article class="offer" id="document-packs">
+        <h3>Document packs</h3>
+        <span class="price">Starting at $15.99</span>
+        <p>Guides you can read and use on your own, such as a Gemini guide. Each pack is priced individually.</p>
+      </article>
+      <article class="offer" id="free-talk">
+        <h3>Free scam-safety talk</h3>
+        <span class="price">Free</span>
+        <p>A free online talk on spotting scams, including AI voice tricks, and keeping your private information safe. <a href="safety/">Read the free scams and safety handout.</a></p>
+      </article>
+      <article class="offer" id="free-library">
+        <h3>Free library</h3>
+        <span class="price">Free</span>
+        <p>Free materials on scams and safety, in plain English: the five habits, mail red flags, and what never to type into AI. <a href="safety/">Open the free library page.</a></p>
+      </article>
     </div>
+    <p class="enroll">Enrollment opens soon. <a href="#signup">Join the waitlist</a> to get notified.</p>
   </section>
 
   <section class="block" id="signup">
-    <h2 class="reveal">Ring the bell</h2>
+    <h2 class="reveal">Join the waitlist</h2>
     <p class="lede">Tell us what you want to learn and how often you want to hear from us. The bell means email, the way a school bell means class.</p>
     <div class="notice reveal">
-      <b>You're signing up for the fAIrbury Academy mailing list.</b> We send on a schedule we set, planned at about once a week. You pick how many emails below: we stop at your number, or when you tell us to stop, whichever comes first. Texts go out only for urgent info, and only if you choose text. Leave any time by replying stop.
+      <b>You're joining the fAIrbury.ai waitlist and mailing list.</b> We send on a schedule we set, planned at about once a week. You pick how many emails below: we stop at your number, or when you tell us to stop, whichever comes first. Texts go out only for urgent info, and only if you choose text. Leave any time by replying stop.
     </div>
     <div class="form-zone">
     <form class="signup" id="signup-form">
@@ -486,7 +568,8 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
           <label><input type="checkbox" name="topics" value="AI basics for everyday life"> AI basics for everyday life</label>
           <label><input type="checkbox" name="topics" value="Making flyers and paperwork easier"> Making flyers and paperwork easier</label>
           <label><input type="checkbox" name="topics" value="Help for my small business"> Help for my small business</label>
-          <label><input type="checkbox" name="topics" value="Just tell me when free classes start"> Just tell me when free classes start</label>
+          <label><input type="checkbox" name="topics" value="Tell me when the free online talk is scheduled"> Tell me when the free online talk is scheduled</label>
+          <label><input type="checkbox" name="topics" value="Tell me when class plan enrollment opens"> Tell me when class plan enrollment opens</label>
         </div>
       </div>
       <div>
@@ -507,9 +590,9 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
         </div>
       </div>
       <div style="text-align:center; margin-top:.35rem;">
-        <button type="submit" class="btn">Ring the bell - sign me up</button>
+        <button type="submit" class="btn">Join the waitlist</button>
       </div>
-      <p class="form-note">For now, Nico reads every signup himself and sends the emails by hand. This page does not save anything you type. Once you press send, your email provider handles it like any other email, and may keep a copy on their side.</p>
+      <p class="form-note">For now, every signup is read and answered by hand. This page does not save anything you type. Once you press send, your email provider handles it like any other email, and may keep a copy on their side.</p>
     </form>
     </div>
   </section>
@@ -518,19 +601,20 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
     <h2 class="reveal">Peek into the classroom</h2>
     <p class="lede">Demo reels of class in session. First one is ready; more are being made.</p>
     <div class="demo">
-      <img class="mark" src="assets/schoolhouse.png" alt="fAIrbury Academy schoolhouse" width="1400" height="900">
+      <picture><source srcset="assets/schoolhouse.webp" type="image/webp"><img class="mark" src="assets/schoolhouse.jpg" alt="" width="800" height="403"></picture>
       <figure>
-        <img class="main" src="assets/teacher-demo-1.png" alt="Anime-style demo: a teacher at the chalkboard asking What is AI?" width="1920" height="1280">
+        <picture><source srcset="assets/teacher-demo-1.webp" type="image/webp"><img class="main" src="assets/teacher-demo-1.jpg" alt="Anime-style demo: a teacher at the chalkboard asking What is AI?" width="1280" height="853" loading="lazy" decoding="async"></picture>
       </figure>
       <p class="cap"><b>Demo 1:</b> a teacher at the board - "What is AI?"</p>
-      <p class="cap">Still being made: the teacher walking the room, one-on-one help at a desk. Free classes are planned at the Fairbury Public Library. Dates are coming.</p>
+      <p class="cap">Still being made: the teacher walking the room, one-on-one help at a desk. The free scam-safety talk will be online. Dates are coming.</p>
     </div>
   </section>
   </main>
 
   <footer>
     <p class="made">Made by f<b>AI</b>rbury.ai</p>
-    <p>fAIrbury Academy - learn AI with your neighbors.</p>
+    <p>fAIrbury.ai: learn AI with your neighbors, online.</p>
+    <nav class="site-nav" aria-label="Site"><a href="safety/">Free scams and safety page</a><a href="#ai-classes">Classes and free materials</a><a href="#signup">Join the waitlist</a></nav>
   </footer>
 
 </div>
@@ -544,7 +628,7 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
 
   /* ----- Context controls dock ----- */
   var themeBtns = Array.prototype.slice.call(document.querySelectorAll('[data-theme-btn]'));
-  var themeNames = { paper: 'Paper', green: 'Green board', black: 'Blackboard' };
+  var themeNames = { paper: 'Paper', green: 'Crimson board', black: 'Navy board' };
   function syncDock() {
     themeBtns.forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.themeBtn === root.dataset.theme));
@@ -651,15 +735,19 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
   }
   var wipe = document.getElementById('wipe');
   var leaving = false;
-  onActivate(document.getElementById('card-board'), function () {
+  var board = document.getElementById('card-board');
+  board.addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0 || calm()) return;
     if (leaving) return;
+    e.preventDefault();
     leaving = true;
     wipe.classList.add('on');
-    setTimeout(function () { window.location.href = 'safety/'; }, calm() ? 90 : 820);
+    setTimeout(function () { window.location.href = board.href; }, 820);
   });
+  window.addEventListener('pageshow', function () { leaving = false; wipe.classList.remove('on'); });
 
   var bell = document.getElementById('card-bell');
-  onActivate(bell, function () {
+  bell.addEventListener('click', function () {
     var img = bell.querySelector('img');
     if (!calm()) {
       img.classList.remove('shake');
@@ -671,9 +759,6 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
     }, calm() ? 0 : 340);
   });
 
-  onActivate(document.getElementById('card-school'), function () {
-    document.getElementById('classroom').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' });
-  });
 
   /* ----- Signup: builds an email, saves nothing ----- */
   var form = document.getElementById('signup-form');
@@ -690,7 +775,7 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
     var channel = form.querySelector('input[name="channel"]:checked').value;
     var count = form.querySelector('input[name="count"]:checked').value;
     var lines = [
-      'MAILING LIST SIGNUP - fAIrbury Academy',
+      'WAITLIST SIGNUP - fAIrbury.ai',
       '',
       'Name: ' + name,
       'Email: ' + email,
@@ -702,7 +787,7 @@ html[data-motion="calm"] .card:hover, html[data-motion="calm"] .card:focus-visib
       'They confirmed the signup notice on the page.'
     ];
     window.location.href = 'mailto:fairburyai@gmail.com'
-      + '?subject=' + encodeURIComponent('Mailing list signup - fAIrbury Academy')
+      + '?subject=' + encodeURIComponent('Waitlist signup - fAIrbury.ai')
       + '&body=' + encodeURIComponent(lines.join('\n'));
   });
 })();

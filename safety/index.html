@@ -3,80 +3,98 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scams and Safety - fAIrbury Academy</title>
+<meta name="description" content="Free scams and safety handout from fAIrbury.ai: five simple habits, mail red flags, what never to type into AI, and what to do if a scam already happened.">
+<link rel="canonical" href="https://fairbury.ai/safety/">
+<meta name="theme-color" content="#111921">
+<link rel="icon" href="../assets/schoolhouse.jpg" type="image/jpeg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="fAIrbury.ai">
+<meta property="og:title" content="Scams and Safety: Free Handout | fAIrbury.ai">
+<meta property="og:description" content="Free scams and safety handout: five simple habits, mail red flags, what never to type into AI, and what to do if a scam already happened.">
+<meta property="og:url" content="https://fairbury.ai/safety/">
+<meta property="og:image" content="https://fairbury.ai/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<title>Scams and Safety: Free Handout | fAIrbury.ai</title>
+<link rel="preload" href="../assets/fonts/AtkinsonHyperlegible-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../assets/fonts/AtkinsonHyperlegible-Bold.ttf" as="font" type="font/ttf" crossorigin>
 <style>
-@font-face { font-family: 'Caveat'; src: url('Caveat-Regular.ttf') format('truetype'); }
-:root { --board:#0D1319; --cream:#FFF6DE; --gold:#FFC800; --muted:#b8ab90; --line:#3a4350; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('../assets/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('../assets/fonts/AtkinsonHyperlegible-Bold.ttf') format('truetype'); font-weight:700; font-style:normal; font-display:swap; }
+:root { --board:#111921; --cream:#FDEEB6; --gold:#F2CD00; --crimson:#A72D2A; --muted:#CFC5A6; --line:#3a4350; --paper:#FBF6E9; }
 * { margin:0; padding:0; box-sizing:border-box; }
-body { background:var(--board); color:var(--cream); font-family:Georgia, serif; line-height:1.65; font-size:17px; }
+body { background:var(--board); color:var(--cream); font-family:'Atkinson Hyperlegible', Arial, sans-serif; line-height:1.65; font-size:17px; }
 body::before { content:''; position:fixed; inset:0; pointer-events:none;
   background:radial-gradient(ellipse at 50% 30%, rgba(255,246,222,0.045), transparent 65%); }
 .wrap { max-width:920px; margin:0 auto; padding:0 24px; position:relative; }
 nav { display:flex; justify-content:space-between; align-items:center; padding:28px 0; border-bottom:2px solid var(--line); }
-.brand { font-family:'Caveat', cursive; font-size:34px; color:var(--cream); }
-.brand b { color:var(--gold); font-weight:normal; }
-.nav-cta { font-size:16px; color:var(--board); background:var(--gold);
+.brand { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:34px; color:var(--cream); }
+.brand b { color:var(--gold); }
+.brand a { color:inherit; text-decoration:none; }
+.nav-links { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.nav-back { font-size:16px; color:var(--cream); text-decoration:underline; text-underline-offset:4px; padding:10px 6px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+.nav-cta { font-size:16px; font-weight:700; color:var(--board); background:var(--gold);
   padding:10px 22px; border-radius:6px; text-decoration:none; }
 .nav-cta:hover { background:var(--cream); }
 .hero { text-align:center; padding:72px 0 56px; }
-.hero h1 { font-family:'Caveat', cursive; font-size:76px; font-weight:normal; line-height:1.15; }
+.hero h1 { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:76px;  line-height:1.15; }
 .hero h1 .gold { color:var(--gold); }
 .hero p.sub { font-size:21px; color:var(--muted); margin-top:22px; max-width:640px; margin-left:auto; margin-right:auto; line-height:1.6; }
 .hero .class-note { display:inline-block; margin-top:26px; font-size:15px; color:var(--muted);
   border:1px dashed var(--line); border-radius:8px; padding:10px 18px; }
 section { padding:52px 0; border-top:2px solid var(--line); }
-h2 { font-family:'Caveat', cursive; font-size:52px; font-weight:normal; text-align:center; margin-bottom:12px; }
+h2 { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:52px;  text-align:center; margin-bottom:12px; }
 h2 .gold { color:var(--gold); }
 .lede { font-size:18px; color:var(--muted); text-align:center; max-width:620px; margin:0 auto 36px; line-height:1.65; }
 .habits { display:grid; gap:16px; }
 .habit { border:2px solid var(--line); border-radius:12px; padding:26px 26px; background:rgba(255,246,222,0.02); }
 .habit .row { display:flex; gap:18px; align-items:baseline; }
-.habit .n { font-family:'Caveat', cursive; font-size:44px; color:var(--gold); flex:0 0 auto; }
-.habit h3 { font-family:'Caveat', cursive; font-size:36px; font-weight:normal; }
+.habit .n { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:44px; color:var(--gold); flex:0 0 auto; }
+.habit h3 { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:36px;  }
 .habit p { font-size:16.5px; color:var(--muted); margin-top:8px; line-height:1.65; }
 .checks { list-style:none; max-width:700px; margin:0 auto; display:grid; gap:14px; }
 .checks li { border:2px solid var(--line); border-radius:10px; padding:18px 22px 18px 58px; position:relative; font-size:17px; }
-.checks li::before { content:'✕'; position:absolute; left:20px; top:16px; font-family:'Caveat', cursive;
+.checks li::before { content:'✕'; position:absolute; left:20px; top:16px; font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700;
   font-size:30px; color:var(--gold); }
 .checks li b { color:var(--cream); font-weight:normal; }
 .checks li span { color:var(--muted); }
 .closer { text-align:center; max-width:640px; margin:26px auto 0; font-size:19px; color:var(--cream); }
-.closer .gold { color:var(--gold); font-family:'Caveat', cursive; font-size:30px; }
+.closer .gold { color:var(--gold); font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:30px; }
 details { border:2px solid var(--line); border-radius:10px; margin:0 auto 12px; max-width:700px; background:rgba(255,246,222,0.02); }
-summary { cursor:pointer; padding:18px 22px; font-family:'Caveat', cursive; font-size:28px; list-style:none; }
+summary { cursor:pointer; padding:18px 22px; font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:28px; list-style:none; }
 summary::-webkit-details-marker { display:none; }
 summary::after { content:' +'; color:var(--gold); }
 details[open] summary::after { content:' -'; }
 details p { padding:0 22px 20px; font-size:16.5px; color:var(--muted); }
 details a { color:var(--gold); }
 form.intake { max-width:700px; margin:0 auto; display:grid; gap:16px; }
-label { display:block; font-family:'Caveat', cursive; font-size:26px; color:var(--cream); margin-bottom:6px; }
+label { display:block; font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:26px; color:var(--cream); margin-bottom:6px; }
 input[type=text], input[type=email], select, textarea {
-  width:100%; font-family:Georgia, serif; font-size:17px; color:var(--cream);
-  background:#131b23; border:2px solid var(--line); border-radius:8px; padding:13px 15px; }
+  width:100%; font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-size:17px; color:var(--cream);
+  background:#18222c; border:2px solid var(--line); border-radius:8px; padding:13px 15px; }
 textarea { min-height:110px; resize:vertical; }
 input:focus, select:focus, textarea:focus { outline:none; border-color:var(--gold); }
-select option { background:#131b23; }
+select option { background:#18222c; }
 .radio-row { display:flex; gap:10px; flex-wrap:wrap; }
-.radio-row label { font-family:Georgia, serif; font-size:16px; color:var(--muted);
+.radio-row label { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-size:16px; color:var(--muted);
   border:2px solid var(--line); border-radius:8px; padding:10px 16px; cursor:pointer; margin:0; }
 .radio-row input { accent-color:var(--gold); margin-right:8px; }
-.btn { display:inline-block; font-size:19px; color:var(--board); background:var(--gold);
-  padding:15px 42px; border-radius:8px; border:none; cursor:pointer; font-family:Georgia, serif; }
+.btn { display:inline-block; font-size:19px; font-weight:700; color:var(--board); background:var(--gold);
+  padding:15px 42px; border-radius:8px; border:none; cursor:pointer; font-family:'Atkinson Hyperlegible', Arial, sans-serif; }
 .btn:hover { background:var(--cream); }
 .btn-ghost { display:inline-block; font-size:17px; color:var(--cream); background:transparent;
-  padding:13px 30px; border-radius:8px; border:2px solid var(--line); cursor:pointer; font-family:Georgia, serif; }
+  padding:13px 30px; border-radius:8px; border:2px solid var(--line); cursor:pointer; font-family:'Atkinson Hyperlegible', Arial, sans-serif; }
 .btn-ghost:hover { border-color:var(--gold); }
 .form-note { font-size:15.5px; color:var(--muted); text-align:center; max-width:600px; margin:6px auto 0; }
 .urgent { max-width:700px; margin:0 auto 34px; border:2px solid var(--gold); border-radius:10px; padding:20px 24px; }
 .urgent p { font-size:17px; }
-.urgent b { color:var(--gold); font-weight:normal; font-family:'Caveat', cursive; font-size:26px; }
+.urgent b { color:var(--gold); font-weight:700; font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:26px; }
 .classbox { max-width:700px; margin:0 auto; text-align:center; }
 .classbox p { font-size:19px; line-height:1.75; color:var(--cream); }
 .classbox p + p { margin-top:16px; }
 footer { border-top:2px solid var(--line); padding:34px 0 48px; text-align:center; }
 footer p { font-size:15px; color:var(--muted); }
-footer .made { font-family:'Caveat', cursive; font-size:26px; color:var(--cream); margin-bottom:8px; }
+footer .made { font-family:'Atkinson Hyperlegible', Arial, sans-serif; font-weight:700; font-size:26px; color:var(--cream); margin-bottom:8px; }
 footer .made b { color:var(--gold); font-weight:normal; }
 @media (max-width:720px) {
   .hero h1 { font-size:52px; }
@@ -99,14 +117,17 @@ footer .made b { color:var(--gold); font-weight:normal; }
 <div class="wrap">
 
   <nav>
-    <div class="brand">f<b>AI</b>rbury Academy</div>
-    <a class="nav-cta" href="#intake">Report something</a>
+    <div class="brand"><a href="../">f<b>AI</b>rbury.ai</a></div>
+    <div class="nav-links">
+      <a class="nav-back" href="../">Back to fAIrbury.ai</a>
+      <a class="nav-cta" href="#intake">Report something</a>
+    </div>
   </nav>
 
   <div class="hero">
     <h1>Scams have scripts.<br><span class="gold">So should you.</span></h1>
     <p class="sub">The tricks change every year. The defenses don't. Five habits, in plain English. Free.</p>
-    <div class="class-note">This page is the handout for the free fAIrbury Academy scams and safety session.</div>
+    <div class="class-note">This page is the free handout for the fAIrbury.ai scams and safety talk.</div>
   </div>
 
   <section id="habits">
@@ -185,7 +206,7 @@ footer .made b { color:var(--gold); font-weight:normal; }
     <h2>Fair <span class="gold">questions</span></h2>
     <p class="lede">The ones people actually ask.</p>
     <details>
-      <summary>Will fAIrbury Academy ever ask for my password or account number?</summary>
+      <summary>Will fAIrbury.ai ever ask for my password or account number?</summary>
       <p>No. We never need it, and we will never ask by phone, text, or email. If someone claiming to be us asks, hang up and tell us through the form below.</p>
     </details>
     <details>
@@ -204,7 +225,7 @@ footer .made b { color:var(--gold); font-weight:normal; }
 
   <section id="intake">
     <h2>Something <span class="gold">fishy?</span> Tell us.</h2>
-    <p class="lede">This goes straight to Nico, not a call center. He reads every message himself.</p>
+    <p class="lede">Every message is read by a person, not a call center.</p>
     <div class="urgent">
       <p><b>Already sent money?</b> Call your bank first, right now, on the number printed on your card. Then come back and tell us.</p>
     </div>
@@ -241,7 +262,7 @@ footer .made b { color:var(--gold); font-weight:normal; }
         </div>
       </div>
       <div style="text-align:center; margin-top:8px;">
-        <button type="submit" class="btn">Send it to Nico</button>
+        <button type="submit" class="btn">Send it to fAIrbury.ai</button>
       </div>
       <p class="form-note">This opens your email app with everything filled in. Note: this page does not save anything you type. Once you press send, your email provider handles it like any other email, and may keep a copy on their side.</p>
     </form>
@@ -250,14 +271,15 @@ footer .made b { color:var(--gold); font-weight:normal; }
   <section>
     <h2>Free <span class="gold">class</span></h2>
     <div class="classbox">
-      <p>fAIrbury Academy teaches scams and safety free at the Fairbury Public Library on Saturdays. Dates are coming.</p>
+      <p>The fAIrbury.ai scam-safety talk is free and online. Dates are coming.</p>
       <p>This page stays useful whether or not you can make it. Print the five habits and put them on the fridge.</p>
     </div>
   </section>
 
   <footer>
     <p class="made">Made by f<b>AI</b>rbury.ai</p>
-    <p>fAIrbury Academy - learn AI with your neighbors.</p>
+    <p>fAIrbury.ai: learn AI with your neighbors, online.</p>
+    <p style="margin-top:8px;"><a href="../" style="color:var(--gold);">Back to fAIrbury.ai</a></p>
   </footer>
 
 </div>
